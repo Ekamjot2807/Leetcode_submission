@@ -175,4 +175,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2363-merge-similar-items](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/2363-merge-similar-items) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
