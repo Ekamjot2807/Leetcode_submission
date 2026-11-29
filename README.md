@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0540-single-element-in-a-sorted-array) |
+| [0941-valid-mountain-array](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0941-valid-mountain-array) |
 | [2363-merge-similar-items](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/2363-merge-similar-items) |
 ## Binary Search Tree
 |  |
