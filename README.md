@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0094-binary-tree-inorder-traversal) |
+| [0143-reorder-list](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0144-binary-tree-preorder-traversal) |
 | [0316-remove-duplicate-letters](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0316-remove-duplicate-letters) |
 ## Tree
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0061-rotate-list) |
+| [0143-reorder-list](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0143-reorder-list) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0125-valid-palindrome) |
+| [0143-reorder-list](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0283-move-zeroes) |
@@ -196,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0219-contains-duplicate-ii) |
+## Recursion
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
