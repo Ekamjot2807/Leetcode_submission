@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0118-pascals-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0219-contains-duplicate-ii](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0540-single-element-in-a-sorted-array) |
 | [0941-valid-mountain-array](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0941-valid-mountain-array) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0219-contains-duplicate-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0389-find-the-difference) |
 | [2363-merge-similar-items](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/2363-merge-similar-items) |
@@ -190,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0181-employees-earning-more-than-their-managers) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
