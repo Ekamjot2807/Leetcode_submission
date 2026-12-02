@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0009-palindrome-number) |
+| [0204-count-primes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0258-add-digits) |
 ## Linked List
 |  |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0118-pascals-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0204-count-primes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0204-count-primes) |
 | [0219-contains-duplicate-ii](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0540-single-element-in-a-sorted-array) |
@@ -215,5 +217,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0258-add-digits) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
