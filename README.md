@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0258-add-digits) |
 ## Linked List
 |  |
 | ------- |
@@ -207,4 +208,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0143-reorder-list) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Ekamjot2807/Leetcode_submission/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
